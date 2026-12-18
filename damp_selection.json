@@ -1,0 +1,469 @@
+{
+  "method": "D-AMP, exact Bernoulli-Gaussian MMSE denoiser",
+  "selected": {
+    "prior_probability": 0.01,
+    "prior_amplitude": 0.7,
+    "noise_factor": 1.2,
+    "damping": 1.0,
+    "iterations": 15,
+    "validation_mse": 0.0003400181547084624
+  },
+  "all_candidates": [
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0003400181547084624
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.00035410238888684424
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0003699809835651756
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.00038021041537142564
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.00038613238917375303
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0004099023570221146
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0004251761592228193
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.00042658764540149497
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.00043782613074756104
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.00043820372450795273
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0004452427446482829
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.000460471548905876
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0004683339200557592
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.00047894224959841745
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0004855863430356516
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.2,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0004952985373916903
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0005031193960769102
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0005064110455462878
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0005155386958393479
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0005355051915845296
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0005455478719175167
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0005473742349152822
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0005703797358141757
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0005805727130950236
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0005816362060484753
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.7,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0006217415365329792
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.2,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0006249834634470713
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0006289910571671684
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.0,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.000646310247117167
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.5,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0006481340355443529
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0006574538116769022
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.7,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.000673592832135989
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0006947628217048387
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0007015032805893143
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.3,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0007015146787074198
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.5,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0007068874711333271
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0007355213436327604
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.7,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0007379545960447762
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.3,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0007655686633989422
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.5,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0007750268272489572
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0007824349324298223
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.7,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0007877916924459079
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.5,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0008277769470729054
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.3,
+      "noise_factor": 0.8,
+      "damping": 1.0,
+      "iterations": 15,
+      "validation_mse": 0.0008354127200138259
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.3,
+      "noise_factor": 1.0,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0008839670062004418
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.7,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0009500851663097266
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.5,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0009828025578727405
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.7,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0010267031944980302
+    },
+    {
+      "prior_probability": 0.01,
+      "prior_amplitude": 0.3,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0010291184217325416
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.5,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0010623627470683875
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.7,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0011103448779192387
+    },
+    {
+      "prior_probability": 0.02,
+      "prior_amplitude": 0.3,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0011134465950126816
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.5,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0011493972303292762
+    },
+    {
+      "prior_probability": 0.04,
+      "prior_amplitude": 0.3,
+      "noise_factor": 0.8,
+      "damping": 0.5,
+      "iterations": 15,
+      "validation_mse": 0.0012047043588278466
+    }
+  ],
+  "validation_photos": [
+    "189080",
+    "302008",
+    "210088",
+    "119082",
+    "3096",
+    "24077",
+    "106024",
+    "42049",
+    "167062",
+    "220075",
+    "159008",
+    "78004",
+    "143090",
+    "45096",
+    "69015",
+    "42012",
+    "14037",
+    "103070",
+    "85048",
+    "8023"
+  ],
+  "test_metrics_used": false,
+  "caveat": "A prior-aware D-AMP adaptation for sparse corruption; not BM3D-D-AMP's natural-image-CS protocol."
+}

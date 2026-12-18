@@ -1,0 +1,646 @@
+{
+  "train_selected": [
+    {
+      "path": "data/BSDS500/train/135037.jpg",
+      "id": "135037",
+      "sha256": "2e9a39a111dc6af1a1af3bc7a88c85b4a206aa42cef01adbbcb9f67ea3bb4216",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.01494354334822393
+    },
+    {
+      "path": "data/BSDS500/train/16052.jpg",
+      "id": "16052",
+      "sha256": "be60accfd2bfa991b779640994308a61cc7bea0c672a45fa2d5649e004a7f15e",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.027448689659841475
+    },
+    {
+      "path": "data/BSDS500/train/189011.jpg",
+      "id": "189011",
+      "sha256": "33f96f0bfcb6d4bbb09555789ee73194c7c30f62f2af824b603f8c04ad684452",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.02995850708569909
+    },
+    {
+      "path": "data/BSDS500/train/153077.jpg",
+      "id": "153077",
+      "sha256": "110645113f9d5c2eb024358a62c87931a6478b102c5c4e9d3ecd1ebb13dc232d",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.032610534187919565
+    },
+    {
+      "path": "data/BSDS500/train/65019.jpg",
+      "id": "65019",
+      "sha256": "f5c2174b99323b9471090ae16efddb50937430d122225502bdebee0db29bcaa6",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.03439907239438001
+    },
+    {
+      "path": "data/BSDS500/train/153093.jpg",
+      "id": "153093",
+      "sha256": "690cdb2ccfcc5a6d7d8a97ca87be3d5270876a044bb6fdb541ae51b2608623c8",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.035090228385709965
+    },
+    {
+      "path": "data/BSDS500/train/302003.jpg",
+      "id": "302003",
+      "sha256": "a80e9a11541b6b93e21ef1d9b21e2434d3d2b729307a5ac86b1a02e066bc52b4",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.038500265769727156
+    },
+    {
+      "path": "data/BSDS500/train/187029.jpg",
+      "id": "187029",
+      "sha256": "e65e91083c8ee708181253fc41c8c6d14ddf45ab3f293c72faa98312632e759a",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.03879773749633017
+    },
+    {
+      "path": "data/BSDS500/train/209070.jpg",
+      "id": "209070",
+      "sha256": "c56032950e50ccebca38ebe3a1545b7c9a374d069d03083fa35cbd490d4e9aa2",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.03966817994477547
+    },
+    {
+      "path": "data/BSDS500/train/271008.jpg",
+      "id": "271008",
+      "sha256": "51810e553db1d021984d797753285f6dded11db5919a55a131a196d988228450",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.04254312771788357
+    },
+    {
+      "path": "data/BSDS500/train/122048.jpg",
+      "id": "122048",
+      "sha256": "82ce6619f12d5c0625436aabf6f281ad9111753d1429c61274cec358ddee08fe",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.04366141266774498
+    },
+    {
+      "path": "data/BSDS500/train/246053.jpg",
+      "id": "246053",
+      "sha256": "111118f64a172e9c67d14da0a5a7a41878ea29d804db0b14a12c03f344b0c678",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.0437326819767124
+    },
+    {
+      "path": "data/BSDS500/train/12074.jpg",
+      "id": "12074",
+      "sha256": "2da4340200aea1bce9a52f3824d50eca50a3dd4a7a923ae3f6de494ae1152ba6",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.04435098683952671
+    },
+    {
+      "path": "data/BSDS500/train/181018.jpg",
+      "id": "181018",
+      "sha256": "dbb26238f5097adc06ae16d8eca151072c7c1f62c2207d8c6635b97d880794bc",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.04495070114982471
+    },
+    {
+      "path": "data/BSDS500/train/239096.jpg",
+      "id": "239096",
+      "sha256": "d8cc6eba60e3ad80bcd1932a7506b524813c1217a678bfd5b5a275b21cf62e66",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.046831998986680966
+    },
+    {
+      "path": "data/BSDS500/train/246016.jpg",
+      "id": "246016",
+      "sha256": "f0d4c02752e0883e838911cef69b2a579a5e47776a373d32a135089a999f7480",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.04747849515722146
+    },
+    {
+      "path": "data/BSDS500/train/118035.jpg",
+      "id": "118035",
+      "sha256": "e15e989aa1f50a0870b5da340a0e939c721fa02b9d2dbb0229f92188fd634907",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.047500271027241456
+    },
+    {
+      "path": "data/BSDS500/train/126039.jpg",
+      "id": "126039",
+      "sha256": "f8327a5e7cc0c8ce726b52043eb28b9ee8009f49d60f8822f77472a2512dd071",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.04773449831111242
+    },
+    {
+      "path": "data/BSDS500/train/187083.jpg",
+      "id": "187083",
+      "sha256": "3a208757b2191f68cc8643f015dd88075160f0920866e2ec8c078e6f8db42158",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.048256044739138935
+    },
+    {
+      "path": "data/BSDS500/train/106025.jpg",
+      "id": "106025",
+      "sha256": "68c0e1afd93d8c4782d97bacea36453e59e2921d261e6f8622dc0832b2196f65",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.04839426850659586
+    },
+    {
+      "path": "data/BSDS500/train/113009.jpg",
+      "id": "113009",
+      "sha256": "6b53775a7a66783fec86a5d6cd69a48ec6907825882f799af2241b31f3bec7db",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.04938378045890149
+    },
+    {
+      "path": "data/BSDS500/train/90076.jpg",
+      "id": "90076",
+      "sha256": "bd9f9463f273b26cbd0a39e653e13a48f3884c41db03ce7fadd75313e6479230",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.04960041268550364
+    },
+    {
+      "path": "data/BSDS500/train/25098.jpg",
+      "id": "25098",
+      "sha256": "4cf953fb3cc6bbb9089483a8bcdc3fb956b3ea9aeb444673f5ab4703fe25705a",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.05204846884674205
+    },
+    {
+      "path": "data/BSDS500/train/35070.jpg",
+      "id": "35070",
+      "sha256": "2451a585fc1817d732c81bd73b14a7614e2a1da7f647e288126a9a76b61df5e6",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0527609040010263
+    },
+    {
+      "path": "data/BSDS500/train/41004.jpg",
+      "id": "41004",
+      "sha256": "18ab4ca2c20426fad316757ea6ab3b260fa6ea37ccff518cd4a7cc329091991b",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.05468535148897024
+    },
+    {
+      "path": "data/BSDS500/train/24063.jpg",
+      "id": "24063",
+      "sha256": "545d3a0f4cbe1fb6b7897ef3cae6a9fcaa681e39616ad73f4e4e99ba95d1a6fb",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.05599574219582691
+    },
+    {
+      "path": "data/BSDS500/train/42078.jpg",
+      "id": "42078",
+      "sha256": "8581db9f492bf49c7c4ccd3afa51d5af4bd9f2584f1478aaba76072a8cb2cd9f",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.058654447664050736
+    },
+    {
+      "path": "data/BSDS500/train/35008.jpg",
+      "id": "35008",
+      "sha256": "c96d0152195351dee60a3bbb1f7e719eb5d977f5d760a778ee7decda2a7f79dd",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0586710079438081
+    },
+    {
+      "path": "data/BSDS500/train/35010.jpg",
+      "id": "35010",
+      "sha256": "1aec271e4b952acee3f5414899633f7d377ac054c7da57bcaa455ae30e40276f",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06225197154116914
+    },
+    {
+      "path": "data/BSDS500/train/238011.jpg",
+      "id": "238011",
+      "sha256": "5434d6bd1f0077fefdd629f87eb58384f8c03f92e5fdce648db7dbdc216dd599",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06398383195667609
+    },
+    {
+      "path": "data/BSDS500/train/198004.jpg",
+      "id": "198004",
+      "sha256": "a3f266b543e084eb9486bae66a09304bb9b90711819e1e4614f72a1a9eb5fc6b",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.06489012447818486
+    },
+    {
+      "path": "data/BSDS500/train/23025.jpg",
+      "id": "23025",
+      "sha256": "5603852f1c983746485bdf459c83961a9b208d540b838697a863056a9d3446d5",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.06567426386251703
+    },
+    {
+      "path": "data/BSDS500/train/353013.jpg",
+      "id": "353013",
+      "sha256": "8b7696a58f1228ac42e8eb5b9ac0af9f100ea4b7eadb0cf66602d878002814f4",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06720839135870489
+    },
+    {
+      "path": "data/BSDS500/train/106020.jpg",
+      "id": "106020",
+      "sha256": "9cd3230d2afde28af85b40cc591e54979f69bf615b68654daaf5e2ac9a88dbe5",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06779496099996983
+    },
+    {
+      "path": "data/BSDS500/train/15088.jpg",
+      "id": "15088",
+      "sha256": "d66df9d54fd05a288493ab11a1383d60166f7fc3c48e4e883f0ec83d8586496b",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.06886630670211015
+    },
+    {
+      "path": "data/BSDS500/train/100080.jpg",
+      "id": "100080",
+      "sha256": "d52ff44bf19e17f49389eca134bcf57a90d27b15671952fabbd2f2334f75aa8e",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.06909534032875637
+    },
+    {
+      "path": "data/BSDS500/train/189003.jpg",
+      "id": "189003",
+      "sha256": "1c54dd3ef1530b2ebd9bdede0c6aa6700fbf65c25ea36a3fa0aa48668e6f5b11",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06931442646677861
+    },
+    {
+      "path": "data/BSDS500/train/22090.jpg",
+      "id": "22090",
+      "sha256": "0d2571b84f29236b5baaa75c917f151876c3d77746796225ec2d6b92d699abe7",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07004666023807987
+    },
+    {
+      "path": "data/BSDS500/train/372047.jpg",
+      "id": "372047",
+      "sha256": "eb4314d3803bba3cd57cdd2be72c7dbe521045579f09fc25a5913752c88753f9",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.07060660952941793
+    },
+    {
+      "path": "data/BSDS500/train/103041.jpg",
+      "id": "103041",
+      "sha256": "1e7ad4076e21f5558e487fddbd20f9553cc4e84629814a79c711f20c38e08461",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07149690669644258
+    },
+    {
+      "path": "data/BSDS500/train/271031.jpg",
+      "id": "271031",
+      "sha256": "49a045a1d2711c4dcd9ffe6f83a56b8c11d7308ab88fedceaf735e4d290457bd",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07163803642068706
+    },
+    {
+      "path": "data/BSDS500/train/35058.jpg",
+      "id": "35058",
+      "sha256": "2cc200475b427bad74a7f58a7f031e320ab14a86affc7a3873301aa78402534a",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07207571902893713
+    },
+    {
+      "path": "data/BSDS500/train/108041.jpg",
+      "id": "108041",
+      "sha256": "4d6b84cff81706d1fb2e10e8225d24c28bf3b3d39d68c572ff2b4fe3adbfe1b9",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.07411745395398829
+    },
+    {
+      "path": "data/BSDS500/train/43083.jpg",
+      "id": "43083",
+      "sha256": "f84b16dc078d7ec78712be49223bbde0378a85d7546980e00849bf717721c7bd",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0745013614079627
+    },
+    {
+      "path": "data/BSDS500/train/138078.jpg",
+      "id": "138078",
+      "sha256": "156743043490583baa9af1ab4d1ae1811359bc5fa94d5c5de3e5b522f4099eb4",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.07609472453389314
+    },
+    {
+      "path": "data/BSDS500/train/124084.jpg",
+      "id": "124084",
+      "sha256": "db2fd9ed255d3d9125637b15ffe60779bb01e135cbb6ccd56bcb54be74653d61",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07610972114106705
+    },
+    {
+      "path": "data/BSDS500/train/156079.jpg",
+      "id": "156079",
+      "sha256": "f00f7cd383ca7952b12071aa7d3ac23faf2903f187679374d0473c840fa20447",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0761240310169439
+    },
+    {
+      "path": "data/BSDS500/train/169012.jpg",
+      "id": "169012",
+      "sha256": "a1580a729655fc9a63ca0d644130e770512e492f2a95d1c0121f4183e42ded50",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07620567610115929
+    },
+    {
+      "path": "data/BSDS500/train/23080.jpg",
+      "id": "23080",
+      "sha256": "e167d0c757e60b9d7832e893a84f04c3afd34627d5d3c3a68b5605161e44d6e7",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07695791795751643
+    },
+    {
+      "path": "data/BSDS500/train/178054.jpg",
+      "id": "178054",
+      "sha256": "8b76b03f5af5720cab1165a19e2d138c767abd95b807d108b29c0db5c0bdeaa2",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07697198696590012
+    },
+    {
+      "path": "data/BSDS500/train/135069.jpg",
+      "id": "135069",
+      "sha256": "667aafa575f92a0f46d2e35021e056a0f5dd781b42787e3146e8d85799af1812",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0783389597117707
+    },
+    {
+      "path": "data/BSDS500/train/323016.jpg",
+      "id": "323016",
+      "sha256": "5ab43672021c622a34fa85931a6f63d10e2c93b297e5c0dd894d3ea25148a42d",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0786649397836872
+    },
+    {
+      "path": "data/BSDS500/train/55075.jpg",
+      "id": "55075",
+      "sha256": "42a554b3cc0eed83ee5ba8b4a1470cf7318e75dd27fc6ca621411e3ca13d7292",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.08085275010819222
+    },
+    {
+      "path": "data/BSDS500/train/253036.jpg",
+      "id": "253036",
+      "sha256": "7a54cba62c89a3e4042c000d9f9333f940e5f7c88e18a11e88a6ea5cf771796a",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0830394072481936
+    },
+    {
+      "path": "data/BSDS500/train/242078.jpg",
+      "id": "242078",
+      "sha256": "433f30806efec69645d37561043e88b46a8500d5a6e508acaf08d3df28c8ed0a",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.08458727170337331
+    },
+    {
+      "path": "data/BSDS500/train/12003.jpg",
+      "id": "12003",
+      "sha256": "82209028e619fa21b087ea9e3863c05febbf1d05d9d4f078e6cd2fb233d67e2b",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.08476295067701015
+    },
+    {
+      "path": "data/BSDS500/train/249087.jpg",
+      "id": "249087",
+      "sha256": "3da8ba0bac946efde6840c5d7bf787cafa4bd198eefb408105270114616e878f",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0850566255637807
+    },
+    {
+      "path": "data/BSDS500/train/376001.jpg",
+      "id": "376001",
+      "sha256": "c91f6ed09df383dd0ac8471d63d93fab4cd6a1a58a8dd6c2dbe0a2bb8b55d14a",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.08527772413833572
+    },
+    {
+      "path": "data/BSDS500/train/46076.jpg",
+      "id": "46076",
+      "sha256": "0dd7dd057a991aba7b44e809a3d03aaf75c8ab889f8b56c5cd1eb1493246f0f8",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.08665476640264244
+    },
+    {
+      "path": "data/BSDS500/train/15004.jpg",
+      "id": "15004",
+      "sha256": "2ed06661ad2089a06ad998a10206d7b4d4ea5340ad9418037d9585185981e0b9",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.08734493974226672
+    }
+  ],
+  "validation_selected": [
+    {
+      "path": "data/BSDS500/validation/189080.jpg",
+      "id": "189080",
+      "sha256": "c8db7afe744b586a8fd7ebb535fd73dd764e3c3335c34be4a59b162cea941100",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.025091652339787024
+    },
+    {
+      "path": "data/BSDS500/validation/302008.jpg",
+      "id": "302008",
+      "sha256": "f8935ab579adfe9d1a71282a025bc25a81ec4e7b6b0468fa1d1ec913f6643fe4",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.028901949378583782
+    },
+    {
+      "path": "data/BSDS500/validation/210088.jpg",
+      "id": "210088",
+      "sha256": "a9f75c4315a16c10abadff1fc7f4b409b173ba6326e95e821ef5a41c02639f30",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.03717026787389686
+    },
+    {
+      "path": "data/BSDS500/validation/119082.jpg",
+      "id": "119082",
+      "sha256": "8cf5ce02395627b797b3da7a3845bcb0da14d66942d422a1c898372b67536d4c",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.05045913272516428
+    },
+    {
+      "path": "data/BSDS500/validation/3096.jpg",
+      "id": "3096",
+      "sha256": "c66477f036b84d478e322c9cc2bd257969d29579549bcf7f35087f2e40d19ff5",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.05302706753870967
+    },
+    {
+      "path": "data/BSDS500/validation/24077.jpg",
+      "id": "24077",
+      "sha256": "d1a4b952de4b1b130f82675757f40fbe22fd71c4e4eb454ffa0b1d9f89bdec63",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.05372399136108619
+    },
+    {
+      "path": "data/BSDS500/validation/106024.jpg",
+      "id": "106024",
+      "sha256": "ea31189313c34be7b7a48b7cd776c17f3afb5585de37a6e740a638320fa9847d",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.057432323083052184
+    },
+    {
+      "path": "data/BSDS500/validation/42049.jpg",
+      "id": "42049",
+      "sha256": "a947a1fc0f0f83fc5ae52a907709447d7a5c3b74bd6bfadf75794116731985c8",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.05824954373658628
+    },
+    {
+      "path": "data/BSDS500/validation/167062.jpg",
+      "id": "167062",
+      "sha256": "120d3b4c9eab16d6dad58004a6ce647a7007ca25a6b98e248a35ed5e70c6d5bf",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06264722980365776
+    },
+    {
+      "path": "data/BSDS500/validation/220075.jpg",
+      "id": "220075",
+      "sha256": "0fcc3e2e5b34f47858dc58587897d6b849558a38a8b9454ebb54a78236b2d0af",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06358356347583173
+    },
+    {
+      "path": "data/BSDS500/validation/159008.jpg",
+      "id": "159008",
+      "sha256": "ce52eb682bc3686ba6907fa7fde3ea8a7f87b105aecfe43b93992ef3c9bad6f2",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06644819231305195
+    },
+    {
+      "path": "data/BSDS500/validation/78004.jpg",
+      "id": "78004",
+      "sha256": "14ab48ad51e27fb7e3b60bcdfba6d5354a4af957893455b5dd53e624da71b971",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.0675541597510557
+    },
+    {
+      "path": "data/BSDS500/validation/143090.jpg",
+      "id": "143090",
+      "sha256": "b080362885015372c4d808000009820d044e21de1ea39f89b02307bfc73a0beb",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.06867249093865749
+    },
+    {
+      "path": "data/BSDS500/validation/45096.jpg",
+      "id": "45096",
+      "sha256": "8a9cd328ef7c8339f0246ec73c14eda01a29545b5fe4782a3c118976e44f26bf",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.0703918892649336
+    },
+    {
+      "path": "data/BSDS500/validation/69015.jpg",
+      "id": "69015",
+      "sha256": "11ee0b6169a765f20df6126e542deeec1b5e0cac2fa45894cc4990b1358a6248",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.07140304706835557
+    },
+    {
+      "path": "data/BSDS500/validation/42012.jpg",
+      "id": "42012",
+      "sha256": "8681423a18c8910f38c801bd3c0dc21627aa99035994c6e37e13dad7424fddd2",
+      "height": 481,
+      "width": 321,
+      "ac_tail_fraction": 0.07456243796652648
+    },
+    {
+      "path": "data/BSDS500/validation/14037.jpg",
+      "id": "14037",
+      "sha256": "5cbff02cd015ece351725d5f89a880d6a70f71f383b412c81071c66546ce5076",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07581442294888115
+    },
+    {
+      "path": "data/BSDS500/validation/103070.jpg",
+      "id": "103070",
+      "sha256": "6d1d9e564b5459e969f65470ff03aa3104af779e93c93ca434ad546477e27261",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.075847320269477
+    },
+    {
+      "path": "data/BSDS500/validation/85048.jpg",
+      "id": "85048",
+      "sha256": "7802d81358356ae5033fdd4be7b475e9e28d6eb5eabba3559594214c603c8ba5",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07703998629704963
+    },
+    {
+      "path": "data/BSDS500/validation/8023.jpg",
+      "id": "8023",
+      "sha256": "c14e203930593ff50b0457bb96a1b1f8165a8b2ceb7c0ebb9ddb283641464f4e",
+      "height": 321,
+      "width": 481,
+      "ac_tail_fraction": 0.07756896554581844
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+*.zip
+*.pt
+*.npy
+*.download
+*.extracting
+image_restoration/vendor/
+image_restoration/assets/
+image_restoration/data/BSDS500/
+image_restoration/data/Kodak24/
+image_restoration/data/*.tgz
+

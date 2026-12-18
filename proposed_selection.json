@@ -1,0 +1,10 @@
+{
+  "method": "proposed",
+  "checkpoint": "proposed_trial0.pt",
+  "checkpoint_sha256": "9ab2f6e9397e9a16d7c483e5468d735b76763e48014fae291a2fc039da53a886",
+  "psnr": 39.69610890156157,
+  "ssim": 0.9832351904102252,
+  "mse": 0.0001224962845020974,
+  "raw_psnr": 38.882289746441316,
+  "raw_mse": 0.00014816786870572692
+}

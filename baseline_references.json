@@ -1,0 +1,47 @@
+{
+  "ista": {
+    "citation": "A. Beck and M. Teboulle, Fast Gradient-Based Algorithms for Constrained Total Variation Image Denoising and Deblurring Problems, SIAM Journal on Imaging Sciences, 2009.",
+    "doi_or_url": "https://doi.org/10.1137/080716542"
+  },
+  "fista": {
+    "citation": "A. Beck and M. Teboulle, A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems, SIAM Journal on Imaging Sciences, 2009.",
+    "doi_or_url": "https://doi.org/10.1137/080716542"
+  },
+  "iht": {
+    "citation": "T. Blumensath and M. E. Davies, Iterative Hard Thresholding for Compressed Sensing, Applied and Computational Harmonic Analysis, 2009.",
+    "doi_or_url": "https://doi.org/10.1016/j.acha.2009.04.002"
+  },
+  "omp": {
+    "citation": "J. A. Tropp and A. C. Gilbert, Signal Recovery from Random Measurements via Orthogonal Matching Pursuit, IEEE TIT, 2007.",
+    "doi_or_url": "https://doi.org/10.1109/TIT.2007.909108"
+  },
+  "cosamp": {
+    "citation": "D. Needell and J. A. Tropp, CoSaMP: Iterative Signal Recovery from Incomplete and Inaccurate Samples, IEEE TIT, 2009.",
+    "doi_or_url": "https://doi.org/10.1109/TIT.2009.2023823"
+  },
+  "ssrnn_2025": {
+    "citation": "Sparse Signal Recovery Neural Network With Application to High-Mobility Massive MIMO-OTFS Communication Systems, IEEE Transactions on Vehicular Technology, 2025.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1109/TVT.2025.3550456"
+  },
+  "structured_sbl_2025": {
+    "citation": "A Structured Neural Network Approach for Learning Improved Iterative Algorithms for SBL, ICASSP, 2025.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1109/ICASSP49660.2025.10890518"
+  },
+  "sbcs_net": {
+    "citation": "SBCS-Net: Sparse Bayesian and Deep Learning Framework for Compressed Sensing in Sensor Networks, Sensors, 2025.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.3390/s25154559"
+  },
+  "sbl_unfold_2025": {
+    "citation": "Sparse Bayesian Learning Unfolding Network for Efficient DoA Estimation in Low SNR, IEEE Transactions on Vehicular Technology, 2025.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1109/TVT.2025.3560445"
+  },
+  "deepcsnet": {
+    "citation": "Compressed Sensing Reconstruction Using DeepCSnet: A Deep Learning Framework, IEEE International Conference on Computer, Communication and Information Technology, 2025.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1109/ICCRTEE64519.2025.11053071"
+  }
+}

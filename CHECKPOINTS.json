@@ -1,0 +1,40 @@
+{
+  "methods": [
+    "alepom",
+    "proposed",
+    "nestd",
+    "usbnet",
+    "csformer",
+    "damp"
+  ],
+  "seed": 2025,
+  "sensor_sha256": "5d8e7c29b4ab5612a4a3c48db364d6a29fd6ffb763f9e1f4c5d56295a8518fb5",
+  "selected": [
+    {
+      "method": "alepom",
+      "checkpoint": "alepom_trial1.pt",
+      "sha256": "243889398574d1f7a380a9409bb84b36bda687cdbcabd140d43c4aa3bb1db105"
+    },
+    {
+      "method": "proposed",
+      "checkpoint": "proposed_trial0.pt",
+      "sha256": "9ab2f6e9397e9a16d7c483e5468d735b76763e48014fae291a2fc039da53a886"
+    },
+    {
+      "method": "nestd",
+      "checkpoint": "nestd_trial0.pt",
+      "sha256": "e5538ecf81290a75694638a86d724a331c8826b99456b752c2f906d93b320755"
+    },
+    {
+      "method": "usbnet",
+      "checkpoint": "usbnet_trial1.pt",
+      "sha256": "5cff8962a1f407c4f573c9b76af6f8f2a72c328e654801debdb37ac312079f6b"
+    },
+    {
+      "method": "csformer",
+      "checkpoint": "csformer_trial1.pt",
+      "sha256": "ba7b0c0d7dbb66bd10047d7f7a7f859dd6112b24e1ad48ccd7b9f5f91289397e"
+    }
+  ],
+  "scope": "Selected original checkpoints copied byte-for-byte; packaging changes no model weights or numerical recovery equations."
+}

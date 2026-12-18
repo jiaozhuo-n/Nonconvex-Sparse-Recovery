@@ -1,0 +1,10 @@
+{
+  "method": "alepom",
+  "checkpoint": "alepom_trial1.pt",
+  "checkpoint_sha256": "243889398574d1f7a380a9409bb84b36bda687cdbcabd140d43c4aa3bb1db105",
+  "psnr": 38.87929797075761,
+  "ssim": 0.9774201451515708,
+  "mse": 0.0001490380542348775,
+  "raw_psnr": 38.10823967291484,
+  "raw_mse": 0.0001774716603764166
+}

@@ -1,0 +1,10 @@
+{
+  "method": "usbnet",
+  "checkpoint": "usbnet_trial1.pt",
+  "checkpoint_sha256": "5cff8962a1f407c4f573c9b76af6f8f2a72c328e654801debdb37ac312079f6b",
+  "psnr": 36.9764214282751,
+  "ssim": 0.9614445172023272,
+  "mse": 0.0002058991834440357,
+  "raw_psnr": 36.04996008263733,
+  "raw_mse": 0.00025463735331388433
+}

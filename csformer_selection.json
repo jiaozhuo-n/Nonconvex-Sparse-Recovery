@@ -1,0 +1,36 @@
+{
+  "method": "csformer",
+  "selected_trial": 1,
+  "checkpoint": "csformer_trial1.pt",
+  "checkpoint_sha256": "ba7b0c0d7dbb66bd10047d7f7a7f859dd6112b24e1ad48ccd7b9f5f91289397e",
+  "train_patch_validation_mse": 0.6224722266197205,
+  "full_validation_photos": {
+    "psnr": 28.07406432401719,
+    "ssim": 0.7713382225298148,
+    "mse": 0.0019633937340644164,
+    "raw_psnr": 26.354659716099704,
+    "raw_mse": 0.003192659310063887
+  },
+  "trials": [
+    {
+      "trial": 0,
+      "lr": 0.0001,
+      "validation_mse": 0.8590946644544601,
+      "best_epoch": 20,
+      "epochs": 120,
+      "parameter_count": 6647143,
+      "checkpoint": "csformer_trial0.pt",
+      "checkpoint_sha256": "76bb04da36e5e3892d31a860bca5bbc390e5c32bf59cefab77ce6feeccaf66c0"
+    },
+    {
+      "trial": 1,
+      "lr": 0.0003,
+      "validation_mse": 0.6224722266197205,
+      "best_epoch": 40,
+      "epochs": 120,
+      "parameter_count": 6647143,
+      "checkpoint": "csformer_trial1.pt",
+      "checkpoint_sha256": "ba7b0c0d7dbb66bd10047d7f7a7f859dd6112b24e1ad48ccd7b9f5f91289397e"
+    }
+  ]
+}
